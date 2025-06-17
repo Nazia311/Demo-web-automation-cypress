@@ -1,0 +1,14 @@
+stages:
+  - test
+
+test-in-test-agent(172.16.6.29):
+    stage: test
+
+    
+
+    tags:
+    - test-runner
+
+    script:
+    - npm install
+    - npx cypress run --spec cypress/e2e/login/login.cy.js
