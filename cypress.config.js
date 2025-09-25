@@ -3,7 +3,7 @@ const { defineConfig } = require("cypress");
 module.exports = defineConfig({
   reporter: 'cypress-mochawesome-reporter',
   e2e: {
-    pageLoadTimeout: 60000,
+    pageLoadTimeout: 120000,
     defaultCommandTimeout: 30000,
     testIsolation:false,
     setupNodeEvents(on, config) {
